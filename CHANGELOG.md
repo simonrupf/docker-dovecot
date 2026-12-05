@@ -1,5 +1,8 @@
 # dovecot change log
 
+## 0.3.3
+update to Alpine 3.25 / dovecot 2.4.5 / openssl 3.5.10
+
 ## 0.3.2
 update to Alpine 3.24 / dovecot 2.4.3 / openssl 3.5.7
 
